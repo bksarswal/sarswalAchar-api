@@ -1,5 +1,5 @@
 {
-  "name": "api-starter",
+  "name": "sarswal-achar-api",
   "version": "0.1.0",
   "description": "Production-ready Express.js, TypeScript & MongoDB API Starter",
   "type": "module",

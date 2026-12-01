@@ -1,4 +1,4 @@
-# Backend API Starter
+# Sarswal Achar API
 
 Production-ready backend REST API starter template built with Node.js, Express 5, TypeScript, and MongoDB.
 
